@@ -5,7 +5,7 @@ dates and times.
 
 |---------+-------------------------------------------------|
 | source  | git:https://github.com/dlowe-net/local-time.git |
-| commit  | 314988a                                         |
+| commit  | 59d93f7                                         |
 | systems | local-time                                      |
 |---------+-------------------------------------------------|
  
