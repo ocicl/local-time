@@ -10,7 +10,7 @@ https://github.com/sharplispers/local-time/pull/144 is merged.
 
 |---------+-------------------------------------------------|
 | source  | git:https://github.com/dlowe-net/local-time.git |
-| commit  | 0000000                                         |
+| commit  | 59d93f7                                         |
 | systems | local-time                                      |
 |---------+-------------------------------------------------|
  
